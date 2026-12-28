@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#101923" />
+  <title>Silver Pass — Winter Run</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="game-shell">
+    <canvas id="scene" aria-label="3D winter mountain racing game"></canvas>
+    <div class="film-grain"></div>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Silver Pass home"><span class="brand-mark">S</span><span>SILVER<span class="brand-light">PASS</span><small>CHINA · HIGH COUNTRY</small></span></a>
+      <div class="session-pill"><span class="live-dot"></span><span id="session-label">FREE DRIVE</span><i></i><span>07:42 AM</span></div>
+      <button id="weather-button" class="weather-button" aria-label="Change weather"><span class="weather-icon">❄</span><span><b id="weather-name">SNOW SQUALL</b><small>WEATHER · LIVE</small></span><span class="weather-switch">↻</span></button>
+    </header>
+    <section class="location"><div class="location-line"></div><span>31° 14′ N &nbsp; 102° 48′ E</span><h1>THE <em>SILVER</em><br>PASS</h1><p>SICHUAN HIGHLANDS <b>·</b> 2,840 M</p></section>
+    <section class="telemetry">
+      <div class="speed-card"><div class="speed-top"><span>VELOCITY</span><span class="speed-unit">KM/H</span></div><div class="speed-row"><strong id="speed-value">000</strong><span class="speed-limit"><i>MAX</i>190</span></div><div class="speed-meter"><span id="speed-fill"></span></div><div class="gear-row"><span id="gear-value">N</span><span>SPORT</span><span class="abs-tag"><i></i> TCS ON</span></div></div>
+      <div class="drive-stats"><div><span>ROUTE</span><b id="distance-value">00.0 <small>KM</small></b></div><div><span>ROAD TEMP</span><b id="temp-value">−6° <small>C</small></b></div><div><span>CONDITION</span><b class="road-condition"><i></i><span id="condition-value">ICY</span></b></div></div>
+    </section>
+    <div class="road-label"><span class="road-label-icon">⌁</span><span>G318<br><b>HIGH MOUNTAIN ROAD</b></span></div>
+    <div class="damage" id="damage-indicator"><span class="damage-label">BODY</span><div class="damage-track"><i id="damage-fill"></i></div><span id="damage-value">100%</span></div>
+    <div class="minimap"><div class="map-title">PASS ROUTE <span>● LIVE</span></div><svg viewBox="0 0 130 74" aria-hidden="true"><path class="map-track" d="M13 68 C32 57 26 45 45 43 S61 25 72 33 S92 48 101 29 S112 15 122 9"/><circle cx="13" cy="68" r="3" class="map-start"/><circle id="map-dot" cx="13" cy="68" r="4" class="map-player"/></svg><div class="map-footer"><span>0.0 KM</span><span>G318 ↗</span></div></div>
+    <div class="weather-toast" id="weather-toast"><span>✦</span><div><b>WEATHER SHIFT</b><small id="toast-message">Snowfall moving across the pass</small></div></div>
+    <div class="crash-flash" id="crash-flash"></div>
+    <div class="mobile-controls" id="mobile-controls"><button data-steer="-1" aria-label="Steer left">‹</button><button data-steer="1" aria-label="Steer right">›</button><button id="mobile-gas" aria-label="Accelerate">▲</button><button id="mobile-brake" aria-label="Brake">▼</button></div>
+    <div class="overlay" id="start-overlay"><div class="intro-card"><div class="eyebrow"><span></span> WINTER DRIVING SERIES <span>01 / 04</span></div><h2>FIND YOUR<br><em>OWN LINE.</em></h2><p>One mountain pass. A changing sky. Just you and the road above the clouds.</p><div class="car-spec"><div class="spec-car">GTR <b>710</b></div><div><span>ALL-WHEEL DRIVE</span><strong>3.8L TWIN TURBO</strong></div><div class="spec-speed"><strong>190</strong><span>KM/H</span></div></div><button id="start-button" class="start-button">START YOUR DRIVE <span>↗</span></button><div class="controls-note"><span>W <b>ACCELERATE</b></span><span>A D <b>STEER</b></span><span>S <b>BRAKE</b></span><span>SPACE <b>HANDBRAKE</b></span></div><div class="mobile-note">TOUCH CONTROLS AVAILABLE IN DRIVE</div></div><div class="overlay-caption">A QUIET ROAD AT THE EDGE OF THE WORLD <span>— &nbsp; 01:24</span></div></div>
+    <div class="pause-overlay hidden" id="pause-overlay"><div class="pause-card"><span class="eyebrow">TAKE A BREATH</span><h2>PAUSED<span>.</span></h2><p>Your line is waiting.</p><button id="resume-button" class="start-button">BACK TO THE PASS <span>↗</span></button></div></div>
+    <footer class="bottom-hint"><span>G318 &nbsp;·&nbsp; SICHUAN, CHINA</span><span id="hint-text">FIND YOUR GRIP &nbsp; · &nbsp; THE PASS IS YOURS</span><span>V 1.08 &nbsp; / &nbsp; WINTER BUILD</span></footer>
+  </main>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
