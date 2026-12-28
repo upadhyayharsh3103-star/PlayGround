@@ -20,8 +20,10 @@
       <button id="weather-button" class="weather-button" aria-label="Change weather"><span class="weather-icon">❄</span><span><b id="weather-name">SNOW SQUALL</b><small>WEATHER · LIVE</small></span><span class="weather-switch">↻</span></button>
     </header>
     <section class="location"><div class="location-line"></div><span>31° 14′ N &nbsp; 102° 48′ E</span><h1>THE <em>SILVER</em><br>PASS</h1><p>SICHUAN HIGHLANDS <b>·</b> 2,840 M</p></section>
+    <section class="race-status" aria-label="Race position"><span>PASS RUN · 3 RIVALS</span><strong id="race-position">P1 <i> / 4</i></strong><small id="race-gap">LEAD THE PACK</small></section>
+    <button id="camera-button" class="camera-button" aria-label="Reset 360 degree camera">360° <span>DRAG TO LOOK</span></button>
     <section class="telemetry">
-      <div class="speed-card"><div class="speed-top"><span>VELOCITY</span><span class="speed-unit">KM/H</span></div><div class="speed-row"><strong id="speed-value">000</strong><span class="speed-limit"><i>MAX</i>190</span></div><div class="speed-meter"><span id="speed-fill"></span></div><div class="gear-row"><span id="gear-value">N</span><span>SPORT</span><span class="abs-tag"><i></i> TCS ON</span></div></div>
+      <div class="speed-card"><div class="speed-top"><span>VELOCITY</span><span class="speed-unit">KM/H</span></div><div class="speed-row"><strong id="speed-value">000</strong><span class="speed-limit"><i>MAX</i>190</span></div><div class="speed-meter"><span id="speed-fill"></span></div><div class="gear-row"><span id="gear-value">N</span><button id="transmission-mode" type="button" aria-label="Toggle automatic or manual transmission">AUTO</button><button id="shift-down" type="button" aria-label="Shift down">−</button><button id="shift-up" type="button" aria-label="Shift up">+</button><span class="abs-tag"><i></i> TCS ON</span></div></div>
       <div class="drive-stats"><div><span>ROUTE</span><b id="distance-value">00.0 <small>KM</small></b></div><div><span>ROAD TEMP</span><b id="temp-value">−6° <small>C</small></b></div><div><span>CONDITION</span><b class="road-condition"><i></i><span id="condition-value">ICY</span></b></div></div>
     </section>
     <div class="road-label"><span class="road-label-icon">⌁</span><span>G318<br><b>HIGH MOUNTAIN ROAD</b></span></div>
